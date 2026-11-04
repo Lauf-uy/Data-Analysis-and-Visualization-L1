@@ -1,5 +1,5 @@
 # Data-Analysis-and-Visualization-L1
-SQL - PYTON - R - PowerBI -LookerStudio proyects
+SQL - PYTHON - R - PowerBI -LookerStudio proyects
 
 # CASE 01 - ETL Pipeline for Sales Data Cleaning
 
